@@ -45,7 +45,7 @@ GitHub Pages (free)
 Push the repo to GitHub
 Go to Settings → Pages
 Set source to main branch, root folder
-Your site will be live at https://yourusername.github.io/repo-name
+Your site will be live at https://Rakib9891.github.io/repo-name
 
 Netlify (free, drag & drop)
 
